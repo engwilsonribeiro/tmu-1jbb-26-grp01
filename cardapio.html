@@ -6,41 +6,48 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Starry | Cardápio</title>
-    <link rel="stylesheet" href="./assets/css/Style.css">
-    <link rel="stylesheet" href="./assets/css/cardapio.css">
+    <title>STARRY - Seu palco, sua música, sua noite</title>
+
+    <link rel="stylesheet" href="assets/css/cardapio.css">
 </head>
 
-<body class="pagina-cardapio">
+<body class="pagina-inicial">
 
     <!-- ================================================= -->
     <!-- MENU -->
     <!-- ================================================= -->
 
-    <nav>
 
-        <!-- Logo principal -->
-        <div class="logomarca-estrela"></div>
 
-        <!-- Estrela decorativa azul -->
-        <div class="logomarca-estrela-azul"></div>
 
-        <!-- Nome da empresa -->
-        <div class="titulo">
-            <h1>STARRY</h1>
-        </div>
+<nav> 
+      <div class="logomarca-estrela"></div> 
+      <!-- Logo --> 
+      <div class="logomarca-estrela-azul"></div> 
+      <!-- Estrela --> 
+      <div class="titulo"><h1>STARRY</h1></div> 
+      <!-- Nome da empresa --> 
+ 
+      <ul> 
+        <!-- Opções de página do menu --> 
+        <li><a href="index.html">Início</a></li> 
+        <!-- Início --> 
+        <li><a href="karaoke.html">Karaokê</a></li> 
+        <!-- Karaokê --> 
+        <li><a href="reservas.html">Shows</a></li> 
+        <!-- Shows --> 
+        <li><a href="cardapio.html">Cardápio</a></li> 
+        <!-- Cardápio --> 
+        <li><a href="about.html">Sobre</a></li> 
+        <!-- Sobre --> 
+        <li><a href="enter.html">Entrar</a></li> 
+        <!-- Login --> 
+      </ul> 
+    </nav> 
 
-        <!-- Opções de página do menu -->
-        <ul>
-            <li><a href="index.html">Início</a></li>
-            <li><a href="karaoke.html">Karaokê</a></li>
-            <li><a href="shows.html">Shows</a></li>
-            <li><a href="cardapio.html">Cardápio</a></li>
-            <li><a href="about.html">Sobre</a></li>
-            <li><a href="enter.html">Entrar</a></li>
-        </ul>
 
-    </nav>
+
+
 
     <!-- ================================================= -->
     <!-- CONTEÚDO PRINCIPAL -->
@@ -52,19 +59,39 @@
         <section class="destaque" id="inicio">
 
             <h2>
-                SABORES PARA<br>
-                A SUA NOITE.
+                SEU PALCO.<br>
+                SUA MÚSICA.<br>
+                SUA NOITE.
             </h2>
 
-            <p>Comidas e drinks especiais para acompanhar cada música.</p>
         </section>
 
         <!-- Categorias do cardápio -->
         <nav class="categorias" aria-label="Categorias do cardápio">
 
-            <a href="#comidas">COMIDAS</a>
-            <a href="#drinks">DRINKS</a>
-        
+            <a href="cevada.html" class="cervejas">
+                CEVADA
+            </a>
+
+            <a href="vinhos.html" class="vinhos">
+                VINHOS
+            </a>
+
+            <a href="refrigerantes.html" class="refrigerantes">
+                REFRIGERANTES
+            </a>
+
+            <a href="sucos.html" class="sucos">
+                SUCOS
+            </a>
+
+            <a href="comidas.html" class="comidas">
+                COMIDAS
+            </a>
+
+            <a href="drinks.html" class="drinks">
+                DRINKS
+            </a>
 
         </nav>
 
@@ -79,18 +106,27 @@
             <div class="container-cards">
 
                 <article class="card card-rosa">
-                    <img class="imagem-produto" src="./assets/img/burger-da-casa.jpg" alt="Burger da casa" loading="lazy">
+                    <img
+                        src="assets/img/burguer.jpg"
+                        alt="Burger da Casa"
+                    >
                     <h3>BURGER DA CASA</h3>
                 </article>
 
                 <article class="card card-amarelo">
-                    <img class="imagem-produto" src="./assets/img/batata-frita.jpg" alt="Batata com cheddar e bacon" loading="lazy">
-                    <h3>BATATA COM CHEDDAR E BACON</h3>
+                    <img
+                        src="assets/img/batata-frita.jpg"
+                        alt="Batata-frita"
+                    >
+                    <h3>BATATA FRITA</h3>
                 </article>
 
                 <article class="card card-roxo">
-                    <img class="imagem-produto" src="./assets/img/bolinha-de-queijo.jpg" alt="Bolinha de queijo" loading="lazy">
-                    <h3>BOLINHA DE CARNE</h3>
+                    <img
+                        src="assets/img/bolinha-queijo.jpg"
+                        alt="Bolinha-de-queijo"
+                    >
+                    <h3>BOLINHA DE QUEIJO</h3>
                 </article>
 
             </div>
@@ -108,18 +144,27 @@
             <div class="container-cards">
 
                 <article class="card card-rosa">
-                    <img class="imagem-produto" src="./assets/img/aperol-spritz.jpg" alt="Aperol Spritz" loading="lazy">
+                    <img
+                        src="assets/img/aperol-spritz.jpg"
+                        alt="Aperol Spritz"
+                    >
                     <h3>APEROL SPRITZ</h3>
                 </article>
 
                 <article class="card card-amarelo">
-                    <img class="imagem-produto" src="./assets/img/margarita.jpg" alt="Tommy's Margarita" loading="lazy">
+                    <img
+                        src="assets/img/caipirinha.jpg"
+                        alt="Caipirinha"
+                    >
                     <h3>CAIPIRINHA</h3>
                 </article>
 
                 <article class="card card-roxo">
-                    <img class="imagem-produto" src="./assets/img/old-fashioned.jpg" alt="Old Fashioned" loading="lazy">
-                    <h3>OLD FASHIONED</h3>
+                    <img
+                        src="assets/img/Moscow-Mule.jpg"
+                        alt="Moscow Mule"
+                    >
+                    <h3>MOSCOW MULE</h3>
                 </article>
 
             </div>
@@ -137,7 +182,7 @@
         <p>Seu palco. Sua música. Sua noite.</p>
     </footer>
 
-    <script src="./assets/java/cardapio.js"></script>
+    <script src="js/script.js"></script>
 
 </body>
 </html>
