@@ -31,7 +31,7 @@ ul {
 
 nav ul li a {
   text-decoration: none;
-  color: #ffffff;
+  color: #000;
   font-weight: bold;
   padding: 10px 20px;
   display: block;
@@ -533,4 +533,71 @@ nav ul {
   .reservation-fields {
     grid-template-columns: 1fr;
   }
+  nav ul li a {
+  text-decoration: none;
+  color: #000000;
+  font-weight: bold;
+  padding: 10px 20px;
+  display: block;
+  background-color: #00fff7;
+  transition: 0.2s;
 }
+
+nav ul li a:hover {
+  background-color: #7b36e6;
+  color: white;
+}
+
+nav {
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100%;
+  margin-top: 0;
+  z-index: 10;
+}
+
+nav ul {
+  padding-left: 72px;
+  z-index: 11;
+}
+
+.logomarca-estrela {
+  position: absolute;
+  top: 200%;
+  left: 0;
+  width: 150px;
+  height: 150px;
+  transform: translateY(-50%);
+  background-image: url("./../img/logo.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  z-index: 12;
+}
+
+.logomarca-estrela-azul {
+  position: absolute;
+  top: 130%;
+  left: -16px;
+  width: 200px;
+  height: 300px;
+  transform: translateY(-50%);
+  background-image: url("./../img/star.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  z-index: 11;
+}
+
+.titulo {
+  position: absolute;
+  h1 {
+    color: #000;
+  }
+  z-index: 13;
+  top: -50px;
+  left: 150px;
+}
+}
+  
