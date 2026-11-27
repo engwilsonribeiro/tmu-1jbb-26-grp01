@@ -1,11 +1,12 @@
+
 body {
-  font-family: "Quantico", sans-serif;
-  margin: 0;
-  padding: 0;
-  background-color: #202020;
-  box-sizing: border-box;
-  min-height: 100vh;
+  font-family: Arial, sans-serif; /* Define a fonte do texto */
+  margin: 0 auto; /* Centraliza o elemento horizontalmente */
+  padding: 0; /* Remove o espaço interno */
+  background-color: #202020; /* Define o fundo cinza-escuro */
+  box-sizing: border-box; /* Inclui bordas e preenchimento no tamanho */
 }
+
 
 button,
 input,
@@ -20,37 +21,123 @@ h1 {
   margin-top: 50px;
 }
 
+
+/* Centraliza os títulos principais, define a cor
+e cria um espaço acima deles. */
+h1 {
+  color: #333; /* Define a cor do título */
+  text-align: center; /* Centraliza o texto */
+  margin-top: 50px; /* Cria espaço acima do título */
+  margin-left: -20px; 
+}
+
+/* Remove os marcadores e espaços padrão da lista,
+organiza os itens lado a lado e define o fundo azul-claro. */
 ul {
-  list-style-type: none;
-  padding: 0;
-  margin: 0;
-  display: flex;
-  justify-content: center;
-  background-color: #00fff7;
+  list-style-type: none; /* Remove os marcadores da lista */
+  padding: 0; /* Remove o espaço interno */
+  margin: 0; /* Remove o espaço externo */
+  display: flex; /* Organiza os itens com Flexbox */
+  justify-content: center; /* Centraliza os itens horizontalmente */
+  background-color: #00fff7; /* Define a cor de fundo do menu */
 }
 
+
+/* ================================================= */
+/* MENU — TEM EM TODAS AS PÁGINAS */
+/* ================================================= */
+
+/* Define a aparência dos links do menu, incluindo cor,
+negrito, espaçamento, fundo e efeitos. */
 nav ul li a {
-  text-decoration: none;
-  color: #000;
-  font-weight: bold;
-  padding: 10px 20px;
-  display: block;
-  background-color: #00fff7;
+  text-decoration: none; /* Remove o sublinhado dos links */
+  color: #000000; /* Define a cor preta do texto */
+  font-weight: bold; /* Deixa o texto em negrito */
+  padding: 10px 20px; /* Cria espaço interno ao redor do texto */
+  display: block; /* Faz o link ocupar o espaço do bloco */
+  background-color: #00fff7; /* Define o fundo azul-claro */
+  transition: 0.2s; /* Suaviza a mudança de aparência */
 }
 
+/* Muda as cores do link quando o usuário passa o mouse sobre ele. */
+nav ul li a:hover {
+  background-color: #7b36e6; /* Muda o fundo para roxo */
+  color: white; /* Muda a cor do texto para branco */
+}
+
+/* Define o posicionamento e a largura do menu,
+além de controlar sua posição na organização das camadas. */
 nav {
-  position: relative;
-  top: 0;
-  left: 0;
-  width: 100%;
-  margin-top: 0;
-  z-index: 1;
+  position: relative; /* Permite posicionar elementos em relação ao menu */
+  top: 0; /* Não desloca o menu para baixo */
+  left: 0; /* Mantém o menu alinhado à esquerda */
+  width: 100%; /* Faz o menu ocupar toda a largura disponível */
+  margin-top: 0; /* Remove o espaço acima do menu */
+  z-index: 10; /* Define a camada em que o menu aparece */
 }
 
+/* Adiciona espaço à esquerda da lista do menu
+e define sua posição em relação às outras camadas. */
 nav ul {
-  padding-left: 72px;
-  z-index: 2;
+  padding-left: 72px; /* Cria espaço interno à esquerda */
+  z-index: 11; /* Define a camada da lista do menu */
 }
+
+
+/* Posiciona a logo principal e ajusta seu tamanho,
+sua imagem e sua exibição dentro do espaço reservado. */
+.logomarca-estrela {
+  position: absolute; /* Permite posicionar a logo independentemente */
+  top: 200%; /* Define a posição vertical da logo */
+  left: 0; /* Alinha a logo à esquerda */
+  width: 150px; /* Define a largura da logo */
+  height: 150px; /* Define a altura da logo */
+  transform: translateY(-50%); /* Ajusta a posição vertical */
+  background-image: url("./../img/logo.png"); /* Carrega a imagem da logo */
+  background-position: center; /* Centraliza a imagem no espaço */
+  background-repeat: no-repeat; /* Impede que a imagem se repita */
+  background-size: contain; /* Ajusta a imagem sem deformá-la */
+  z-index: 12; /* Coloca a logo em uma camada superior */
+}
+
+/* Posiciona a estrela azul e ajusta seu tamanho
+e a forma como a imagem aparece na página. */
+.logomarca-estrela-azul {
+  position: absolute; /* Permite posicionar a estrela independentemente */
+  top: 130%; /* Define a posição vertical da estrela */
+  left: -16px; /* Desloca a estrela um pouco para a esquerda */
+  width: 200px; /* Define a largura da estrela */
+  height: 600px; /* Define a altura da estrela */
+  transform: translateY(-100%); /* Ajusta a posição vertical */
+  background-image: url("./../img/star.png"); /* Carrega a imagem da estrela */
+  background-position: center; /* Centraliza a imagem no espaço */
+  background-repeat: no-repeat; /* Impede que a imagem se repita */
+  background-size: contain; /* Ajusta a imagem sem deformá-la */
+  z-index: 11; /* Define a camada da estrela */
+}
+.pagina-inicial .imagem-principal {
+  width: 92%; /* Faz a área ocupar 92% da largura disponível */
+  height: 390px; /* Define a altura da área da imagem */
+  margin: 25px auto 0; /* Cria espaço acima e centraliza horizontalmente */
+  background-color: white; /* Define o fundo branco */
+  overflow: hidden; /* Esconde partes que ultrapassam os limites */
+  border: 6px solid #00fff7; /* Adiciona uma borda azul-clara */
+  box-sizing: border-box; /* Inclui a borda no tamanho total */
+  position: relative; /* Serve de referência para elementos posicionados */
+}
+/* Posiciona o nome STARRY e define a cor do título
+h1 que estiver dentro desse elemento. */
+.titulo {
+  position: absolute; /* Permite posicionar o título independentemente */
+  h1 {
+    color: #000; /* Define a cor preta do título interno */
+  }
+  z-index: 13; /* Coloca o nome em uma camada superior */
+  top: -50px; /* Desloca o elemento para cima */
+  left: 150px; /* Posiciona o elemento à direita */
+}
+
+
 
 .home-content {
   position: relative;
