@@ -32,7 +32,7 @@ ul {
   justify-content: center; /* Centraliza os itens horizontalmente */
   background-color: #00fff7; /* Define a cor de fundo do menu */
 }
-
+/*
 /* Define a aparência dos links do menu, incluindo cor,
 negrito, espaçamento, fundo e efeitos. */
 nav ul li a {
@@ -175,7 +175,7 @@ nav ul {
     font-size: 20px;
     text-align: left;
 }
-
+*/
 /* ================================================= */
 /* DESTAQUE PRINCIPAL */
 /* ================================================= */

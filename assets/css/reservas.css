@@ -41,7 +41,7 @@ ul {
   justify-content: center; /* Centraliza os itens horizontalmente */
   background-color: #00fff7; /* Define a cor de fundo do menu */
 }
-
+/*
 
 /* ================================================= */
 /* MENU — TEM EM TODAS AS PÁGINAS */
@@ -115,6 +115,9 @@ e a forma como a imagem aparece na página. */
   background-size: contain; /* Ajusta a imagem sem deformá-la */
   z-index: 11; /* Define a camada da estrela */
 }
+
+
+*/
 .pagina-inicial .imagem-principal {
   width: 92%; /* Faz a área ocupar 92% da largura disponível */
   height: 390px; /* Define a altura da área da imagem */
