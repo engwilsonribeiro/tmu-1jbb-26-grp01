@@ -296,6 +296,123 @@ dos parágrafos da seção história. */
   line-height: 1.7; /* Aumenta o espaço entre as linhas para facilitar a leitura */
 }
 
+/* ================================================= */
+/* EQUIPE */
+/* ================================================= */
+
+/* Área da equipe */
+.equipe {
+  width: 92%; /* Define a largura da seção como 92% da tela */
+  margin: 40px auto 0; /* Centraliza a seção e cria 40 pixels de espaço acima */
+  padding: 45px; /* Define 45 pixels de espaço interno */
+  background-color: #151515; /* Define a cor de fundo */
+  box-sizing: border-box; /* Inclui o preenchimento e as bordas no tamanho total */
+  text-align: center; /* Centraliza os textos */
+  border-top: 6px solid #ff00d4; /* Adiciona uma borda rosa na parte superior */
+}
+
+/* Título */
+.titulo-equipe {
+  margin-bottom: 35px; /* Cria espaço abaixo do título */
+}
+
+.titulo-equipe span {
+  color: #00fff7; /* Define a cor do texto como ciano */
+  font-size: 14px; /* Define o tamanho da fonte */
+  font-weight: bold; /* Deixa o texto em negrito */
+  letter-spacing: 2px; /* Aumenta o espaço entre as letras */
+}
+
+.titulo-equipe h2 {
+  margin: 10px 0 0; /* Cria 10 pixels de espaço acima do título */
+  color: #ffff00; /* Define a cor do título como amarelo */
+  font-size: 48px; /* Define o tamanho da fonte */
+  text-shadow: 5px 5px 0 #7b36e6; /* Adiciona uma sombra roxa ao texto */
+}
+
+/* Foto do grupo */
+.foto-grupo {
+  width: 100%; /* Faz a área ocupar toda a largura disponível */
+  max-width: 450px; /* Limita a largura máxima a 450 pixels */
+  height: 500px; /* Define a altura da área da foto */
+  margin: 0 auto 45px; /* Centraliza a foto e cria espaço abaixo */
+  overflow: hidden; /* Esconde qualquer parte da imagem que ultrapasse a área */
+  border: 4px solid #00fff7; /* Adiciona uma borda ciano ao redor da foto */
+  box-sizing: border-box; /* Inclui a borda no tamanho total */
+}
+
+.foto-grupo img {
+  width: 100%; /* Faz a imagem ocupar toda a largura da área */
+  height: 100%; /* Faz a imagem ocupar toda a altura da área */
+  object-fit: contain; /* Mostra a imagem inteira sem cortar */
+  display: block; /* Remove espaços extras abaixo da imagem */
+}
+
+/* Área dos integrantes */
+.equipe-conteudo {
+  display: flex; /* Organiza os integrantes usando Flexbox */
+  justify-content: center; /* Centraliza os integrantes horizontalmente */
+  flex-wrap: wrap; /* Permite que os integrantes passem para outra linha */
+  gap: 55px; /* Define o espaço entre os integrantes */
+}
+
+/* Cada integrante */
+.integrante {
+  width: 200px; /* Define a largura da área de cada integrante */
+  text-align: center; /* Centraliza o conteúdo */
+}
+
+/* Fotos individuais */
+.integrante img {
+  width: 160px; /* Define a largura da foto */
+  height: 160px; /* Define a altura da foto */
+  border-radius: 50%; /* Deixa a imagem redonda */
+  object-fit: cover; /* Preenche o espaço da foto sem deformar a imagem */
+  object-position: center top; /* Prioriza a parte superior da imagem no enquadramento */
+  border: 4px solid #7b36e6; /* Adiciona uma borda roxa à foto */
+}
+
+/* Nome */
+.integrante h3 {
+  margin: 15px 0 8px; /* Cria espaço acima e abaixo do nome */
+  color: #ffff00; /* Define a cor do nome como amarelo */
+  font-size: 23px; /* Define o tamanho da fonte */
+}
+
+/* Cargo */
+.integrante p {
+  margin: 0; /* Remove as margens do parágrafo */
+  color: #00fff7; /* Define a cor do cargo como ciano */
+  font-size: 14px; /* Define o tamanho da fonte */
+  font-weight: bold; /* Deixa o cargo em negrito */
+  line-height: 1.5; /* Define o espaçamento entre as linhas */
+}
+
+/* Responsividade da equipe */
+@media (max-width: 768px) { /* Aplica os ajustes quando a tela tem até 768 pixels */
+
+  .equipe {
+    padding: 30px; /* Reduz o espaço interno da seção */
+  }
+
+  .titulo-equipe h2 {
+    font-size: 38px; /* Diminui o tamanho do título */
+  }
+
+  .foto-grupo {
+    height: 230px; /* Reduz a altura da foto do grupo em telas menores */
+  }
+
+  .equipe-conteudo {
+    gap: 35px; /* Reduz o espaço entre os integrantes */
+  }
+
+  .integrante {
+    width: 100%; /* Faz cada integrante ocupar toda a largura disponível */
+  }
+}
+
+
 
 /* ================================================= */
 /* MISSÃO */
@@ -790,5 +907,16 @@ para adaptar o conteúdo às telas menores. */
 para que ela se ajuste melhor às telas menores. */
   .frase-final h2 {
     font-size: 38px; /* Diminui o tamanho da fonte para 38 pixels */
+  }
+  /* Ajusta a foto do grupo para telas menores,
+  diminuindo sua altura para caber melhor na tela. */
+  .foto-grupo {
+    height: 300px;
+  }
+
+  /* Ajusta o enquadramento das fotos individuais
+  para priorizar a parte superior das imagens. */
+  .integrante img {
+    object-position: center top; 
   }
 }
